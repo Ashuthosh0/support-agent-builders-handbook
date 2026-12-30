@@ -1,0 +1,9 @@
+kind_of_ticket,action_that_fixed_it,times_in_sample,minutes_per_ticket,home_of_the_answer,rule_on_paper,damage_if_wrong,way_to_avoid_the_ticket,verdict,remarks
+Order status,Found the tracking and sent it,62,6,system,yes,low,Send the tracking link at dispatch,begin here,Example only
+Question about returns,Repeated what the policy says,28,5,document,yes,low,Put the policy link in order emails,begin here,Example only
+New address before packing,Changed it on the order,14,7,system,yes,medium,Let people change it from the confirmation,automate and approve,Example only
+Damaged item refund,Looked at the photo and paid it back,17,12,system,partly,medium,Pack items better,rule needed first,Example only
+Missing parcel,Rang the courier,21,25,person,no,medium,Use another courier,staff,Example only
+Product safety report,A manager phoned them,1,60,person,yes,high,,staff,Example only
+,,,,,,,,,
+,,,,,,,,,
